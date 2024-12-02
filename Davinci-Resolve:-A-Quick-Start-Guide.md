@@ -7,3 +7,5 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 </em>
 </p>
 </blockquote>
+
+# Table of Contents
