@@ -17,7 +17,7 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 1. [How To Render A Video](#How-To-Render-A-Video)
 
 ## What Is Davinci Resolve?
-1. Click on either the "Cut" or "Edit" tabs at the bottom of the screen
+Davinci Resolve is a free editing software where you can edit video and audio, color grade, and create visual effects and motion graphics
 ###### Figure 1. 
 
 ## How To Import Clips
