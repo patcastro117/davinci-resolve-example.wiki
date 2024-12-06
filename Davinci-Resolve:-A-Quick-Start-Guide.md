@@ -18,7 +18,7 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 
 ## What Is Davinci Resolve?
 1. Click on either the "Cut" or "Edit" tabs at the bottom of the screen
-
+###### Figure 1. 
 
 ## How To Import Clips
 
