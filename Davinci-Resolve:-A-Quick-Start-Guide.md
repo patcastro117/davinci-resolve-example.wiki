@@ -10,5 +10,23 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 
 # Table of Contents
 1. [What Is Davinci Resolve?](#What-Is-Davinci-Resolve?)
+1. [How To Import Clips](#How-To-Import-Clips)
+1. [How To Add Text](#How-To-Add-Text)
+1. [How To Add Motion To An Object](#How-To-Add-Motion-To-An-Object)
+1. [How To Add A Fade Transition](#How-To-Add-A-Fade-Transition)
+1. [How To Render A Video](#How-To-Render-A-Video)
 
 ## What Is Davinci Resolve?
+1. Click on either the "Cut" or "Edit" tabs at the bottom of the screen
+
+
+## How To Import Clips
+
+## How To Add Text
+
+## How To Add Motion To An Object
+
+## How To Add A Fade Transition
+
+## How To Render A Video
+
