@@ -9,3 +9,6 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 </blockquote>
 
 # Table of Contents
+1. [What Is Davinci Resolve?](#What-Is-Davinci-Resolve?)
+
+## What Is Davinci Resolve?
