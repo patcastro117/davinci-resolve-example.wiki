@@ -18,15 +18,46 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 
 ## What Is Davinci Resolve?
 Davinci Resolve is a free editing software where you can edit video and audio, color grade, and create visual effects and motion graphics
-###### Figure 1. 
 
 ## How To Import Clips
+1. Click on either the "Cut" or "Edit" tabs at the bottom of the screen. [Add Figure]
+2. Click on "File" at the top. [Add Figure]
+3. Scroll down to "Import" and hover over it. This will bring up the dropdown menu.  [Add Figure]
+4. Inside, click on "Media".  [Add Figure]
+5. Search for you desired piece of video/sound and click on it.
+6. Click "Open".
 
 ## How To Add Text
+1. Click on the "Edit" tab at the bottom of the screen.  [Add Figure]
+2. On the left side of the screen, click on the arrow next to "Toolbox". [Add Figure]
+3. Select "Titles" from the dropdown menu. [Add Figure]
+4. Click and drag the "Text" panel over to the timeline. [Add Figure]
+5. Drag the red arrow so that it hovers over the text block. [Add Figure]
+6. Over in the inspector, on the top right of the screen, enter the desired text. [Add Figure]
 
 ## How To Add Motion To An Object
+1. Click on the "Edit" tab at the bottom of the screen. [Add Figure]
+2. Drag the red arrow to the beginning of the clip. [Add Figure]
+3. Place your object at the desired starting point. [Add Figure]
+4. Over in the inspector, under the "Transform" panel, find the "Position" values. [Add Figure]
+5. Click on the diamond button. [Add Figure]
+6. Drag the red arrow to the end of the clip. [Add Figure]
+7. Place your object at the desired ending point. [Add Figure]
+8. Play the clip back and it should look something like this. [Add Figure]
 
 ## How To Add A Fade Transition
+1. Click on the "Edit" tab at the bottom of the screen. [Add Figure]
+2. On the left side of the screen, click on the arrow next to "Toolbox". [Add Figure]
+3. Select "Video Transitions" from the dropdown menu. [Add Figure]
+4. Scroll all the way up until you reach the "Dissolve" section. Then, drag the "Cross Dissolve" panel over to the timeline, in between the 2 clips. [Add Figure]
+5. Play the clip back and it should look something like this. [Add Figure]
 
 ## How To Render A Video
+1. When you have your clips ready, click on the "Deliver" tab at the bottom of the screen. [Add Figure]
+2. At the top of the "Render Settings" panel, click on "H.264" for default settings. [Add Figure]
+3. Give the video file a name. [Add Figure]
+4. Choose a location for your video file. [Add Figure]
+5. At the bottom of the panel, click "Add to Render Queue". [Add Figure]
+6. On the right side of the screen, click on "Render All". [Add Figure]
+
 
