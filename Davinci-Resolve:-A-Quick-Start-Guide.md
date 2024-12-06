@@ -21,6 +21,7 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 
 ## How To Import Clips
 1. Click on either the "Cut" or "Edit" tabs at the bottom of the screen. [Add Figure]
+###### Figure 1. 
 2. Click on "File" at the top. [Add Figure]
 3. Scroll down to "Import" and hover over it. This will bring up the dropdown menu.  [Add Figure]
 4. Inside, click on "Media".  [Add Figure]
