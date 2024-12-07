@@ -53,8 +53,8 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 8. Play the clip back and it should look something like this. [gif of final result]
 
 ## How To Add A Fade Transition
-1. Click on the "Edit" tab at the bottom of the screen. [Add Figure]
-2. On the left side of the screen, click on the arrow next to "Toolbox". [Add Figure]
+1. Click on the "Edit" tab at the bottom of the screen. [link to edit figure]
+2. On the left side of the screen, click on the arrow next to "Toolbox". [link to toolbox figure]
 3. Select "Video Transitions" from the dropdown menu. [Add Figure]
 4. Scroll all the way up until you reach the "Dissolve" section. Then, drag the "Cross Dissolve" panel over to the timeline, in between the 2 clips. [Add Figure]
 5. Play the clip back and it should look something like this. [Add Figure]
