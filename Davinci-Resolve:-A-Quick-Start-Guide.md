@@ -20,13 +20,19 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 Davinci Resolve is a free editing software where you can edit video and audio, color grade, and create visual effects and motion graphics.
 
 ## How To Import Clips
-1. Click on either the "Cut" or "Edit" tabs at the bottom of the screen. [focus on tabs]
+1. Click on either the "Cut" or "Edit" tabs at the bottom of the screen.
 ###### Figure 1. 
-![Find File](url)
-2. Click on "File" at the top. [point at File]
-3. Scroll down to "Import" and hover over it. This will bring up the dropdown menu.  [show dropdown]
-4. Inside, click on "Media".  [Add Figure]
-5. Search for your desired and open it.
+![Enter Cut Or Edit Tab](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-cut.png)
+2. Click on "File" at the top.
+###### Figure 2.
+![Find File](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-file.png)
+3. Scroll down to "Import" and hover over it. This will bring up the dropdown menu.
+###### Figure 3.
+![Hover Over Import And Bring Up Dropdown](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-import.png)
+4. Inside, click on "Media".
+###### Figure 4. 
+![Find Media](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-media.png)
+5. Search for your desired clip and open it.
 
 ## How To Add Text
 1. Click on the "Edit" tab at the bottom of the screen.  [Add Figure]
