@@ -43,14 +43,14 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 6. Over in the inspector, on the top right of the screen, enter the desired text. [show hello world image]
 
 ## How To Add Motion To An Object
-1. Click on the "Edit" tab at the bottom of the screen. [Add Figure]
-2. Drag the red arrow to the beginning of the clip. [Add Figure]
-3. Place your object at the desired starting point. [Add Figure]
-4. Over in the inspector, under the "Transform" panel, find the "Position" values. [Add Figure]
-5. Click on the diamond button. [Add Figure]
-6. Drag the red arrow to the end of the clip. [Add Figure]
-7. Place your object at the desired ending point. [Add Figure]
-8. Play the clip back and it should look something like this. [Add Figure]
+1. Click on the "Edit" tab at the bottom of the screen. [link to edit figure]
+2. Drag the red arrow to the beginning of the clip. [point to red arrow at beginning of timeline]
+3. Place your object at the desired starting point. [gif of square moving to starting point]
+4. Over in the inspector, under the "Transform" panel, find the "Position" values. [143, show transform panel]
+5. Click on the diamond button. [143, point at keyframe]
+6. Drag the red arrow to the end of the clip. [point to red arrow at end of timeline]
+7. Place your object at the desired ending point. [gif of square moving to ending point]
+8. Play the clip back and it should look something like this. [gif of final result]
 
 ## How To Add A Fade Transition
 1. Click on the "Edit" tab at the bottom of the screen. [Add Figure]
