@@ -25,8 +25,7 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 2. Click on "File" at the top. [point at File]
 3. Scroll down to "Import" and hover over it. This will bring up the dropdown menu.  [show dropdown]
 4. Inside, click on "Media".  [Add Figure]
-5. Search for you desired piece of video/sound and click on it.
-6. Click "Open".
+5. Search for your desired and open it.
 
 ## How To Add Text
 1. Click on the "Edit" tab at the bottom of the screen.  [Add Figure]
