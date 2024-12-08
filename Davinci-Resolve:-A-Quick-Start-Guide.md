@@ -23,39 +23,50 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 1. Click on either the "Cut" or "Edit" tabs at the bottom of the screen.
 ###### Figure 1. Cut and Edit tabs
 ![Enter Cut Or Edit Tab](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-cut.png)
+
 2. Click on "File" at the top.
 ###### Figure 2. File menu
 ![Find File](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-file.png)
+
 3. Scroll down to "Import" and hover over it. This will bring up the dropdown menu.
 ###### Figure 3. Import option inside of File menu
 ![Hover Over Import And Bring Up Dropdown](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-import.png)
+
 4. Inside, click on "Media".
 ###### Figure 4. Media option inside of Import dropdown menu
 ![Find Media](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-media.png)
+
 5. Search for your desired clip and open it.
 
 ## How To Add Text
 1. Click on the "Edit" tab at the bottom of the screen.
 ###### Figure .
 ![Find Edit Tab](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-edit.png)
+
 2. On the left side of the screen, click on the arrow next to "Toolbox". 
 ###### Figure .
 ![Click Toolbox Arrow](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-toolbox.png)
+
 3. Select "Titles" from the dropdown menu.
 ###### Figure .
 ![Select Titles](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-titles.png)
+
 4. Click and drag the "Text" panel over to the timeline.
 ###### Figure .
 ![Drag text panel to timeline](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-transition.gif)
+
 5. Drag the red arrow so that it hovers over the text block.
 ###### Figure .
 ![Drag Red Arrow](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-dragArrow.gif)
+
 6. Over in the inspector, on the top right of the screen, enter the desired text. 
 ###### Figure .
 ![Enter Desired Text](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-helloWorld.png)
 
 ## How To Add Motion To An Object
-1. Click on the "Edit" tab at the bottom of the screen. [link to edit figure]
+1. Click on the "Edit" tab at the bottom of the screen. [Figure x](#Click-on-the-"Edit"-tab-at-the-bottom-of-the-screen.)
+###### Figure . 
+![Drag text panel to timeline](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-transition.gif)
 2. Drag the red arrow to the beginning of the clip. [point to red arrow at beginning of timeline]
 3. Place your object at the desired starting point. [gif of square moving to starting point]
 4. Over in the inspector, under the "Transform" panel, find the "Position" values. [143, show transform panel]
