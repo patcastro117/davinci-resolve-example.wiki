@@ -40,7 +40,7 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 
 ## How To Add Text
 1. Click on the "Edit" tab at the bottom of the screen.
-###### Figure .
+###### Figure E.
 ![Find Edit Tab](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-edit.png)
 
 2. On the left side of the screen, click on the arrow next to "Toolbox". 
@@ -64,7 +64,7 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 ![Enter Desired Text](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-helloWorld.png)
 
 ## How To Add Motion To An Object
-1. Click on the "Edit" tab at the bottom of the screen. [Figure x](#Click-on-the-"Edit"-tab-at-the-bottom-of-the-screen.)
+1. Click on the "Edit" tab at the bottom of the screen. [Figure E](#Figure-E)
 ###### Figure . 
 ![Drag text panel to timeline](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-transition.gif)
 2. Drag the red arrow to the beginning of the clip. [point to red arrow at beginning of timeline]
