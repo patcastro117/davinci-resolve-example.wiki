@@ -39,6 +39,9 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 2. On the left side of the screen, click on the arrow next to "Toolbox". [point to arrow next to toolbox]
 3. Select "Titles" from the dropdown menu. [point to titles]
 4. Click and drag the "Text" panel over to the timeline. [show gif of dragging text panel]
+###### Figure x.
+![Drag text panel to timeline](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-cut.png)
+
 5. Drag the red arrow so that it hovers over the text block. [show gif of dragging red arrow]
 6. Over in the inspector, on the top right of the screen, enter the desired text. [show hello world image]
 
