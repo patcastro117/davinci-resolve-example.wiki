@@ -55,16 +55,16 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 ## How To Add A Fade Transition
 1. Click on the "Edit" tab at the bottom of the screen. [link to edit figure]
 2. On the left side of the screen, click on the arrow next to "Toolbox". [link to toolbox figure]
-3. Select "Video Transitions" from the dropdown menu. [Add Figure]
-4. Scroll all the way up until you reach the "Dissolve" section. Then, drag the "Cross Dissolve" panel over to the timeline, in between the 2 clips. [Add Figure]
-5. Play the clip back and it should look something like this. [Add Figure]
+3. Select "Video Transitions" from the dropdown menu. [point to video transitions]
+4. Scroll all the way up until you reach the "Dissolve" section. Then, drag the "Cross Dissolve" panel over to the timeline, in between the 2 clips. [gif of adding transition]
+5. Play the clip back and it should look something like this. [gif of final result]
 
 ## How To Render A Video
-1. When you have your clips ready, click on the "Deliver" tab at the bottom of the screen. [Add Figure]
-2. At the top of the "Render Settings" panel, click on "H.264" for default settings. [Add Figure]
-3. Give the video file a name. [Add Figure]
-4. Choose a location for your video file. [Add Figure]
-5. At the bottom of the panel, click "Add to Render Queue". [Add Figure]
-6. On the right side of the screen, click on "Render All". [Add Figure]
+1. When you have your clips ready, click on the "Deliver" tab at the bottom of the screen. [point to deliver tab]
+2. At the top of the "Render Settings" panel, click on "H.264" for default settings. [point to h.264]
+3. Give the video file a name. [point to video file name]
+4. Choose a location for your video file.
+5. At the bottom of the panel, click "Add to Render Queue". [point to render queue]
+6. On the right side of the screen, click on "Render All". [point to render all]
 
 
