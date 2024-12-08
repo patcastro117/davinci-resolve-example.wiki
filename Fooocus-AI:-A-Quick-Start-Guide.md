@@ -11,7 +11,7 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 # Table of Contents
 1. [What Is Fooocus AI?](#What-Is-Fooocus-AI?)
 1. [How To Generate An Image](#How-To-Generate-An-Image)
-1. [How To Upscale An Image](#How-To-Upscale An Image)
+1. [How To Upscale An Image](#How-To-Upscale-An-Image)
 1. [Optimize Settings For Faster Image Generation](#Optimize-Settings-For-Faster-Image-Generation)
 1. [How To Change The Image Background](#How-To-Change-The-Image-Background)
 1. [How To Extend An Image](#How-To-Extend-An-Image)
