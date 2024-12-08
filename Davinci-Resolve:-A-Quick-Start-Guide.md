@@ -65,15 +65,34 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 
 ## How To Add Motion To An Object
 1. Click on the "Edit" tab at the bottom of the screen. [Figure E](#Figure-E)
+2. Drag the red arrow to the beginning of the clip.
+###### Figure .
+![Drag Arrow To Start](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrow.png)
+
+3. Place your object at the desired starting point.
 ###### Figure . 
-![Drag text panel to timeline](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-transition.gif)
-2. Drag the red arrow to the beginning of the clip. [point to red arrow at beginning of timeline]
-3. Place your object at the desired starting point. [gif of square moving to starting point]
-4. Over in the inspector, under the "Transform" panel, find the "Position" values. [143, show transform panel]
-5. Click on the diamond button. [143, point at keyframe]
-6. Drag the red arrow to the end of the clip. [point to red arrow at end of timeline]
-7. Place your object at the desired ending point. [gif of square moving to ending point]
-8. Play the clip back and it should look something like this. [gif of final result]
+![Place Object At Start](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-startingPoint.gif)
+
+4. Over in the inspector, under the "Transform" panel, find the "Position" values.
+###### Figure . 
+![Show Position Values In Transform Panel](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-transform.png)
+
+5. Click on the diamond button.
+###### Figure . 
+![Click Keyframe](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-keyframe.png)
+
+6. Drag the red arrow to the end of the clip.
+###### Figure . 
+![Drag Arrow To End](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrowEnd.png)
+
+7. Place your object at the desired ending point. 
+###### Figure . 
+![Place Object At End](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-endingPoint.gif)
+
+8. Play the clip back and it should look something like this.
+###### Figure . 
+![Final Result](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-result.gif)
+
 
 ## How To Add A Fade Transition
 1. Click on the "Edit" tab at the bottom of the screen. [link to edit figure]
