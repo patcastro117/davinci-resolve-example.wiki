@@ -35,15 +35,24 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 5. Search for your desired clip and open it.
 
 ## How To Add Text
-1. Click on the "Edit" tab at the bottom of the screen.  [point to edit]
-2. On the left side of the screen, click on the arrow next to "Toolbox". [point to arrow next to toolbox]
-3. Select "Titles" from the dropdown menu. [point to titles]
-4. Click and drag the "Text" panel over to the timeline. [show gif of dragging text panel]
-###### Figure x.
+1. Click on the "Edit" tab at the bottom of the screen.
+###### Figure .
+![Find Edit Tab](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-edit.png)
+2. On the left side of the screen, click on the arrow next to "Toolbox". 
+###### Figure .
+![Click Toolbox Arrow](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-toolbox.png)
+3. Select "Titles" from the dropdown menu.
+###### Figure .
+![Select Titles](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-titles.png)
+4. Click and drag the "Text" panel over to the timeline.
+###### Figure .
 ![Drag text panel to timeline](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-transition.gif)
-
-5. Drag the red arrow so that it hovers over the text block. [show gif of dragging red arrow]
-6. Over in the inspector, on the top right of the screen, enter the desired text. [show hello world image]
+5. Drag the red arrow so that it hovers over the text block.
+###### Figure .
+![Drag Red Arrow](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-dragArrow.gif)
+6. Over in the inspector, on the top right of the screen, enter the desired text. 
+###### Figure .
+![Enter Desired Text](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-helloWorld.png)
 
 ## How To Add Motion To An Object
 1. Click on the "Edit" tab at the bottom of the screen. [link to edit figure]
