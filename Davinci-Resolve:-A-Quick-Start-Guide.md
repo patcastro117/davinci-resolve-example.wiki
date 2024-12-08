@@ -44,7 +44,7 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 ![Find Edit Tab](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-edit.png)
 
 2. On the left side of the screen, click on the arrow next to "Toolbox". 
-###### Figure .
+###### Figure T.
 ![Click Toolbox Arrow](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-toolbox.png)
 
 3. Select "Titles" from the dropdown menu.
@@ -95,11 +95,20 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 
 
 ## How To Add A Fade Transition
-1. Click on the "Edit" tab at the bottom of the screen. [link to edit figure]
-2. On the left side of the screen, click on the arrow next to "Toolbox". [link to toolbox figure]
-3. Select "Video Transitions" from the dropdown menu. [point to video transitions]
-4. Scroll all the way up until you reach the "Dissolve" section. Then, drag the "Cross Dissolve" panel over to the timeline, in between the 2 clips. [gif of adding transition]
-5. Play the clip back and it should look something like this. [gif of final result]
+1. Click on the "Edit" tab at the bottom of the screen. [Figure E](#Figure-E)
+2. On the left side of the screen, click on the arrow next to "Toolbox". [Figure T](#Figure-T)
+3. Select "Video Transitions" from the dropdown menu. 
+###### Figure . 
+![Select Video Transitions](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-trans.png)
+
+4. Scroll all the way up until you reach the "Dissolve" section. Then, drag the "Cross Dissolve" panel over to the timeline, in between the 2 clips.
+###### Figure . 
+![Drag Cross Dissolve To Timeline](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-transition.gif)
+
+5. Play the clip back and it should look something like this. 
+###### Figure . 
+![Final Result](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-result.gif)
+
 
 ## How To Render A Video
 1. When you have your clips ready, click on the "Deliver" tab at the bottom of the screen. [point to deliver tab]
