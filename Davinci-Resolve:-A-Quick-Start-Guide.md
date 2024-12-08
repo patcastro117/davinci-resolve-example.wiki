@@ -64,7 +64,7 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 ![Enter Desired Text](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-helloWorld.png)
 
 ## How To Add Motion To An Object
-1. Click on the "Edit" tab at the bottom of the screen. [Figure 5](#Figure-5)
+1. Click on the "Edit" tab at the bottom of the screen. [Figure 5](#Figure-5-Edit-tab-at-the-bottom-of-the-screen)
 2. Drag the red arrow to the beginning of the clip.
 ###### Figure 11. Red arrow at the beginning of the clip
 ![Drag Arrow To Start](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrow.png)
@@ -95,8 +95,8 @@ Davinci Resolve is a free editing software where you can edit video and audio, c
 
 
 ## How To Add A Fade Transition
-1. Click on the "Edit" tab at the bottom of the screen. [Figure 5](#Figure-5)
-2. On the left side of the screen, click on the arrow next to "Toolbox". [Figure 6](#Figure-6)
+1. Click on the "Edit" tab at the bottom of the screen. [Figure 5](#Figure-5-Edit-tab-at-the-bottom-of-the-screen)
+2. On the left side of the screen, click on the arrow next to "Toolbox". [Figure 6](#Figure-6-Arrow-next-to-Toolbox)
 3. Select "Video Transitions" from the dropdown menu. 
 ###### Figure 18. Video Transitions in the dropdown menu
 ![Select Video Transitions](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-trans.png)
