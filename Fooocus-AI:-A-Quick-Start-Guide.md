@@ -99,18 +99,9 @@ Fooocus AI is a free editing software where you can edit video and audio, color 
 
 
 ## How To Extend An Image
-1. Click on the "Input Image" button below the text box.
-###### Figure 21. Deliver tab
-![Click Deliver Tab](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-render-deliver.png)
-
-2. Click on the "Inpaint or Outpaint" tab at the bottom of the screen.
-###### Figure 22. Inpaint or Outpaint tab
-![Click H264](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-render-h264.png)
-
-3. Click on the text box to add an image or drag a previously generated image from above.
-###### Figure 23. File Name
-![Add File Name](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-render-fileName.png)
-
+1. Click on the "Input Image" button below the text box [Figure 5](#Figure-5-Input-Image-button).
+2. Click on the "Inpaint or Outpaint" tab at the bottom of the screen. [Figure inpaint](#Figure----)
+3. Click on the text box to add an image or drag a previously generated image from above [Figure drag img]().
 4. Ensure that the Method selected is "Inpaint or Outpaint (default)".
 ###### Figure 24. Inpaint or Outpaint is the Method
 ![Add File Location](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-render-fileLocation.png)
