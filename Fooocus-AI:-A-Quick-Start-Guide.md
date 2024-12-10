@@ -60,7 +60,7 @@ Fooocus AI is a free editing software where you can edit video and audio, color 
 
 
 ## Optimize Settings For Faster Image Generation
-1. Click on the "Advanced" button below the text box.
+1. Click on the "Advanced" button below the text box. [Figure 1](#Figure-1-Advanced-button)
 2. In the performance section, select "Speed"
 ###### Figure 11. Speed option in performance section
 ![Drag Arrow To Start](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrow.png)
@@ -80,7 +80,7 @@ Fooocus AI is a free editing software where you can edit video and audio, color 
 
 
 ## How To Change The Image Background
-1. Click on the "Input Image" button below the text box.
+1. Click on the "Input Image" button below the text box. [Figure 5](#Figure-5-Input-Image-button)
 2. Click on the "Inpaint or Outpaint" tab at the bottom of the screen.
 3. Click on the text box to add an image or drag a previously generated image from above. 
 ###### Figure 18. Video Transitions in the dropdown menu
@@ -94,8 +94,8 @@ Fooocus AI is a free editing software where you can edit video and audio, color 
 ###### Figure 20. Brushing over the area to be changed
 ![Final Result](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-result.gif)
 
-6. Inside the "Inpaint Additional Prompt" box, type your desired change
-7. Click "Generate"
+6. Inside the "Inpaint Additional Prompt" box, type your desired change.
+7. Click "Generate" [Figure 5](#Figure-5-Generate-Button).
 
 
 ## How To Extend An Image
