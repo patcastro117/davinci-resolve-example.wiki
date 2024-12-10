@@ -17,7 +17,7 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 1. [How To Extend An Image](#How-To-Extend-An-Image)
 
 ## What Is Fooocus AI?
-Fooocus AI is a free editing software where you can edit video and audio, color grade, and create visual effects and motion graphics.
+Fooocus AI is a software for generating images through the use of artificial intelligence.
 
 ## How To Generate An Image
 1. Click on the "Advanced" button below the text box. [point to advanced]
