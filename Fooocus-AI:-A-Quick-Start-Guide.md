@@ -20,81 +20,87 @@ Disclaimer: This is example software documentation and help content on GitHub Wi
 Fooocus AI is a software for generating images through the use of artificial intelligence.
 
 ## How To Generate An Image
-1. Click on the "Advanced" button below the text box. [point to advanced]
+1. Click on the "Advanced" button below the text box.
 ###### Figure 1. Advanced button
-![Enter Cut Or Edit Tab](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-cut.png)
+![Click On Advanced Button](https://github.com/patcastro117/wiki-page-example/blob/main/fai-generate-advanced.png)
 
-2. In the panel to the right, in the settings tab, click on the preset dropdown and select "initial". [point to initial in preset dropdown]
+2. In the panel to the right, in the settings tab, click on the preset dropdown and select "initial".
 ###### Figure 2. "initial" option inside dropdown menu
-![Find File](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-file.png)
+![Click On Preset Dropdown and Select Initial](https://github.com/patcastro117/wiki-page-example/blob/main/fai-generate-initial.png)
 
-3. Drag the slider for "Image Number" down to 1. [point to image number]
+3. Drag the slider for "Image Number" down to 1.
 ###### Figure 3. Image Number slider
-![Hover Over Import And Bring Up Dropdown](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-import.png)
+![Drag Image Number Slider](https://github.com/patcastro117/wiki-page-example/blob/main/fai-generate-imgNumber.png)
 
-4. Inside of the text box, type "armored soldier", "helmet", "blue armor", "glowing blue eyes", "warm lighting". [point at text box]
+4. Inside of the text box, type "armored soldier", "helmet", "blue armor", "glowing blue eyes", "warm lighting".
 ###### Figure 4. Prompts inside the text box
-![Find Media](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-media.png)
+![Enter Prompts](https://github.com/patcastro117/wiki-page-example/blob/main/fai-generate-prompt.png)
 
-5. Click "Generate" [point at Generate button]
+5. Click "Generate".
 ###### Figure 5. Generate button
+![Generate Image](https://github.com/patcastro117/wiki-page-example/blob/main/fai-generate-generate.png)
 
 ## How To Upscale An Image
 1. Using the image that was just generated, click on the "Input Image" button.
 ###### Figure 5. Input Image button
-![Find Edit Tab](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-edit.png)
+![Click On Input Image](https://github.com/patcastro117/wiki-page-example/blob/main/fai-upscale-input.png)
 
 2. Make sure the "Upscale or Variation" tab is selected.
 ###### Figure 6. Upscale or Variation tab
-![Click Toolbox Arrow](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-toolbox.png)
+![Select Upscale Or Variation](https://github.com/patcastro117/wiki-page-example/blob/main/fai-upscale-upVar.png)
 
 3. Drag the image into the box
 ###### Figure 7. Image inside the Upscale or Variation box
-![Select Titles](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-titles.png)
+![Drag Image](https://github.com/patcastro117/wiki-page-example/blob/main/fai-upscale-drag.png)
 
 4. Select "Upscale (Fast 2x)"
 ###### Figure 8. Upscale option
-![Drag text panel to timeline](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-transition.gif)
+![Select Upscale Fast 2x](https://github.com/patcastro117/wiki-page-example/blob/main/fai-upscale-fast2x.png)
 
 5. Click "Generate" [Figure 5](#Figure-5-Generate-Button)
 
 
 ## Optimize Settings For Faster Image Generation
-1. Click on the "Advanced" button below the text box. [Figure 1](#Figure-1-Advanced-button)
-2. In the performance section, select "Speed"
+1. Click on the "Advanced" button below the text box [Figure 1](#Figure-1-Advanced-button).
+2. In the performance section, select "Speed".
 ###### Figure 11. Speed option in performance section
-![Drag Arrow To Start](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrow.png)
+![Select Speed](https://github.com/patcastro117/wiki-page-example/blob/main/fai-optimize-speed.png)
 
 3. Drag the slider for "Image Number" down to 1 [Figure 3](#Figure-3-Image-Number-slider)
 4. Click on the "Advanced" tab on the panel to the right.
 ###### Figure 13. Advanced tab to the right
-![Show Position Values In Transform Panel](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-transform.png)
+![Click On Advanced Tab](https://github.com/patcastro117/wiki-page-example/blob/main/fai-optimize-advTab.png)
 
 5. Click on the "Developer Debug Mode" button. This will bring up the debug tools.
 ###### Figure 14. Developer Debug Mode button in debug tools
-![Click Keyframe](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-keyframe.png)
+![Click Developer Debug Mode](https://github.com/patcastro117/wiki-page-example/blob/main/fai-optimize-debug.png)
 
 6. Scroll down to the bottom. Then select "Disable Preview".
 ###### Figure 15. Disable Preview button
-![Drag Arrow To End](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrowEnd.png)
+![Select Disable Preview](https://github.com/patcastro117/wiki-page-example/blob/main/fai-optimize-disable.png)
 
 
 ## How To Change The Image Background
 1. Click on the "Input Image" button below the text box. [Figure 5](#Figure-5-Input-Image-button)
 2. Click on the "Inpaint or Outpaint" tab at the bottom of the screen.
+###### Figure . 
+![Click On Inpaint or Outpaint](https://github.com/patcastro117/wiki-page-example/blob/main/fai-bg-inOut.png)
+
 3. Click on the text box to add an image or drag a previously generated image from above. 
 ###### Figure 18. Video Transitions in the dropdown menu
-![Select Video Transitions](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-trans.png)
+![Drag Image](https://github.com/patcastro117/wiki-page-example/blob/main/fai-bg-dragImg.png)
 
 4. Adjust brush size by clicking the brush button and dragging the slider.
 ###### Figure 19. Brush size button
-![Drag Cross Dissolve To Timeline](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-transition.gif)
+![Adjust Brush Size](https://github.com/patcastro117/wiki-page-example/blob/main/fai-bg-slider.png)
 
 5. Brush over the object you want to change. 
 ###### Figure 20. Brushing over the area to be changed
-![Final Result](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-result.gif)
+![Brush Area](https://github.com/patcastro117/wiki-page-example/blob/main/fai-bg-brushOver.png)
 
 6. Inside the "Inpaint Additional Prompt" box, type your desired change.
+###### Figure . Inpaint Additional Prompt text box
+![Type Prompts](https://github.com/patcastro117/wiki-page-example/blob/main/fai-bg-prompt.png)
 7. Click "Generate" [Figure 5](#Figure-5-Generate-Button).
 
 
@@ -103,11 +109,11 @@ Fooocus AI is a software for generating images through the use of artificial int
 2. Click on the "Inpaint or Outpaint" tab at the bottom of the screen. [Figure inpaint](#Figure----)
 3. Click on the text box to add an image or drag a previously generated image from above [Figure drag img]().
 4. Ensure that the Method selected is "Inpaint or Outpaint (default)".
-###### Figure 24. Inpaint or Outpaint is the Method
-![Add File Location](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-render-fileLocation.png)
+###### Figure 24. Inpaint or Outpaint Method
+![Select Method](https://github.com/patcastro117/wiki-page-example/blob/main/fai-extend-inOut.png)
 
 5. Choose the directions you want your image to be extended. In this case, we want to extend the left and right portion of the image. We will select "Left" and "Right".
 ###### Figure 25. Left and Right selected as directions
-![Add To Render Queue](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-render-addQueue.png)
+![Select Directional Parameters](https://github.com/patcastro117/wiki-page-example/blob/main/fai-extend-leftRight.png)
 
 6. Click "Generate". [Figure 5](#Figure-5-Generate-Button)
