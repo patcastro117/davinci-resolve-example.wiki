@@ -21,66 +21,70 @@ Spotify is an online audio streaming service where you can listen to music, audi
 ## How To Create A Playlist
 1. At the home screen, click on the "+" icon next to the "Your Library" Section on the left side.
 ###### Figure 1. Advanced button
-!["+" Icon](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-cut.png)
+!["+" Icon](https://github.com/patcastro117/wiki-page-example/blob/main/spot-create-plus.png)
 
 2. Select "Create a new playlist".
 ###### Figure 2. Create A New Playlist option
-![Create Playlist](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-file.png)
+![Create Playlist](https://github.com/patcastro117/wiki-page-example/blob/main/spot-create-playlist.png)
 
 3. Click on the large text to bring up a detail editing pop up.
 ###### Figure 3. Large text
-![Click Large Text](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-import.png)
+![Click Large Text](https://github.com/patcastro117/wiki-page-example/blob/main/spot-create-clickText.png)
 
 4. Here, you can change the name, photo, or optionally give it a description.
 5. Click "Save".
 ###### Figure 4. Detail box
-![Save](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-import-media.png)
+![Save](https://github.com/patcastro117/wiki-page-example/blob/main/spot-create-save.png)
 
 
 
 ## How To Add A Song To A Playlist
 1. Search for a song you want to add.
 ###### Figure 5. Search box
-![Search Song](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-edit.png)
+![Search Song](https://github.com/patcastro117/wiki-page-example/blob/main/spot-add-search.png)
 
 2. Click on the "..." icon to bring up a menu.
 ###### Figure 6. Song's menu
-![Click Ellipse](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-toolbox.png)
+![Click Ellipse](https://github.com/patcastro117/wiki-page-example/blob/main/spot-add-ellipse.png)
 
 3. Hover over "Add to playlist" to bring up a submenu.
 ###### Figure 7. Add To Playlist submenu
-![Add To Playlist](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addText-titles.png)
+![Add To Playlist](https://github.com/patcastro117/wiki-page-example/blob/main/spot-add-playlist.png)
 
 4. Scroll down to find your desired playlist and click on it.
 ###### Figure 8. List of playlists
-![Scroll And Find Playlist](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-transition.gif)
+![Scroll And Find Playlist](https://github.com/patcastro117/wiki-page-example/blob/main/spot-add-hover.png)
 
 
 ## How To Share A Playlist
-1. At the playlist screen, click on the "..." icon to bring up a menu. [Figure .](#)
+1. At the playlist screen, click on the "..." icon to bring up a menu. 
+###### Figure 9. Playlist's menu
+[Click Ellipse](https://github.com/patcastro117/wiki-page-example/blob/main/spot-share-ellipse.png)
 2. Hover over "Share" to bring up a submenu.
-###### Figure 11. Share option
-![Share option](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrow.png)
+###### Figure 10. Share option
+![Share option](https://github.com/patcastro117/wiki-page-example/blob/main/spot-share-hover.png)
 
 3. Click on "Copy link to playlist"
-###### Figure . Copy option
-![Copy Link](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrow.png)
+###### Figure 11. Copy option
+![Copy Link](https://github.com/patcastro117/wiki-page-example/blob/main/spot-share-copy.png)
 
 
 ## How To Play An Artist's Radio
 1. Search for your desired artist.
-###### Figure . Search box
-![Search Artist](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrow.png)
+###### Figure 12. Search box
+![Search Artist](https://github.com/patcastro117/wiki-page-example/blob/main/spot-radio-search.png)
+
 2. Scroll down to the "Featuring" section.
-###### Figure . Featuring section
-![Scroll To Featuring Section](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrow.png)
+###### Figure 13. Featuring section
+![Scroll To Featuring Section](https://github.com/patcastro117/wiki-page-example/blob/main/spot-radio-featuring.png)
+
 3. Click on your artist's name followed by "Radio". 
-###### Figure 18. Video Transitions in the dropdown menu
-![Click Artist Radio](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addFade-trans.png)
+###### Figure 14. Video Transitions in the dropdown menu
+![Click Artist Radio](https://github.com/patcastro117/wiki-page-example/blob/main/spot-radio-artistRadio.png)
 
 4. Click on the green play button to play the radio playlist.
-###### Figure . Green play button
-![Click Play Button](https://github.com/patcastro117/wiki-page-example/blob/main/davinci-addMotion-dragArrow.png)
+###### Figure 15. Green play button
+![Click Play Button](https://github.com/patcastro117/wiki-page-example/blob/main/spot-radio-play.png)
 
 
 
