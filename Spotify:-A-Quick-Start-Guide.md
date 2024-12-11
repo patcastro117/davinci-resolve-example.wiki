@@ -59,7 +59,8 @@ Spotify is an online audio streaming service where you can listen to music, audi
 ## How To Share A Playlist
 1. At the playlist screen, click on the "..." icon to bring up a menu. 
 ###### Figure 9. Playlist's menu
-[Click Ellipse](https://github.com/patcastro117/wiki-page-example/blob/main/spot-share-ellipse.png)
+![Click Ellipse](https://github.com/patcastro117/wiki-page-example/blob/main/spot-share-ellipse.png)
+
 2. Hover over "Share" to bring up a submenu.
 ###### Figure 10. Share option
 ![Share option](https://github.com/patcastro117/wiki-page-example/blob/main/spot-share-hover.png)
