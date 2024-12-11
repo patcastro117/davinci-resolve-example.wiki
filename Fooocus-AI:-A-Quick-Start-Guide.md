@@ -81,7 +81,7 @@ Fooocus AI is a software for generating images through the use of artificial int
 
 
 ## How To Change The Image Background
-1. Click on the "Input Image" button below the text box. [Figure 5](#Figure-5-Input-Image-button)
+1. Click on the "Input Image" button below the text box. [Figure 6](#Figure-6-Input-Image-button)
 2. Click on the "Inpaint or Outpaint" tab at the bottom of the screen.
 ###### Figure 14. Inpaint or Outpaint tab
 ![Click On Inpaint or Outpaint](https://github.com/patcastro117/wiki-page-example/blob/main/fai-bg-inOut.png)
@@ -105,7 +105,7 @@ Fooocus AI is a software for generating images through the use of artificial int
 
 
 ## How To Extend An Image
-1. Click on the "Input Image" button below the text box [Figure 5](#Figure-5-Input-Image-button).
+1. Click on the "Input Image" button below the text box [Figure 6](#Figure-6-Input-Image-button).
 2. Click on the "Inpaint or Outpaint" tab at the bottom of the screen. [Figure 14](#Figure-14-Inpaint-or-Outpaint-tab)
 3. Click on the text box to add an image or drag a previously generated image from above [Figure 15](#Figure-1-Video-Transitions-in-the-dropdown-menu).
 4. Ensure that the Method selected is "Inpaint or Outpaint (default)".
