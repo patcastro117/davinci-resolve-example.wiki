@@ -87,7 +87,7 @@ Fooocus AI is a software for generating images through the use of artificial int
 ![Click On Inpaint or Outpaint](https://github.com/patcastro117/wiki-page-example/blob/main/fai-bg-inOut.png)
 
 3. Click on the text box to add an image or drag a previously generated image from above. 
-###### Figure 15. Video Transitions in the dropdown menu
+###### Figure 15. Input Image box
 ![Drag Image](https://github.com/patcastro117/wiki-page-example/blob/main/fai-bg-dragImg.png)
 
 4. Adjust brush size by clicking the brush button and dragging the slider.
@@ -107,7 +107,7 @@ Fooocus AI is a software for generating images through the use of artificial int
 ## How To Extend An Image
 1. Click on the "Input Image" button below the text box [Figure 6](#Figure-6-Input-Image-button).
 2. Click on the "Inpaint or Outpaint" tab at the bottom of the screen. [Figure 14](#Figure-14-Inpaint-or-Outpaint-tab)
-3. Click on the text box to add an image or drag a previously generated image from above [Figure 15](#Figure-1-Video-Transitions-in-the-dropdown-menu).
+3. Click on the text box to add an image or drag a previously generated image from above [Figure 15](#Figure-15-Input-Image-box).
 4. Ensure that the Method selected is "Inpaint or Outpaint (default)".
 ###### Figure 19. Inpaint or Outpaint Method
 ![Select Method](https://github.com/patcastro117/wiki-page-example/blob/main/fai-extend-inOut.png)
